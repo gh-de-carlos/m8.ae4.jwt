@@ -1,0 +1,19 @@
+{
+  "name": "m8.ae4.jwt",
+  "version": "1.0.0",
+  "description": "Small application crafted to learn JWT usage.",
+  "license": "ISC",
+  "author": "Carlos Pizarro Morales",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3"
+  }
+}
